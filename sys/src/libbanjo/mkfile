@@ -1,0 +1,35 @@
+</$objtype/mkfile
+
+LIB=/$objtype/lib/libbanjo.a
+OFILES=\
+	banjo.$O\
+
+HFILES=/sys/include/banjo.h\
+	dat.h\
+	arpeggio.inc\
+	instrument_change.inc\
+	music_init.inc\
+	music_play.inc\
+	music_queue.inc\
+	music_stop.inc\
+	music_update.inc\
+	mute_unmute.inc\
+	pitch_slide.inc\
+	process_channels_tic.inc\
+	process_new_line.inc\
+	update_pitch_registers.inc\
+	vibrato.inc\
+	volume_macro.inc\
+	opll/drum_tables.inc\
+	opll/note_on_off.inc\
+	opll/pitch_slide.inc\
+	opll/vibrato.inc\
+	opll/volume_change.inc\
+	opll/fnums_fm.inc\
+	sn/note_on_off.inc\
+	sn/pitch_slide.inc\
+	sn/vibrato.inc\
+	sn/volume_change.inc\
+	sn/fnums_sn.inc\
+
+</sys/src/cmd/mksyslib
